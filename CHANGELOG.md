@@ -1,0 +1,45 @@
+# Changelog
+
+## 1.0 — 2026-12-24
+
+First public build. Signed with a Developer ID certificate (not yet notarized by Apple: see the install guide).
+
+- Download: [RinoCut-Pro-1.0.dmg](https://github.com/iptvlistingpro-eng/rinocutpro/releases/download/v1.0/RinoCut-Pro-1.0.dmg)
+- SHA-256: `f906664ccd21c18289e711fa9a04aa549b4fa5817105e96da14b228fedf8a4d8`
+- Requires macOS 14.0+ · Apple Silicon (arm64) · Notarized: no
+
+**Highlights of this build**
+
+- 👥 Team workboard: send / take build jobs through a shared folder
+- ☁️ Back up & restore all templates, music, Post Planner and settings
+- 🎙️ Dub with your own voice (Personal Voice or ElevenLabs clone)
+- 🗣️ Speaker identification: color by person, cut by speaker, multi-voice dubbing
+- 🎵 Music fits the video length automatically, joined on the beat
+- 📦 Channel pack: share your Component Box and project templates with the whole team
+- 🔑 Premium voices: add your ElevenLabs, OpenAI, Google, Azure or FPT.AI API key
+- 📊 Track how posted videos perform and get tips from your own numbers
+- 🧩 My project templates: save once, swap clips for a new video
+- 🎼 Your channel's music library: measures tempo, suggests tracks that fit
+- 🆚 Titles & covers A/B
+- 🌍 Multilingual subtitles + dubbing of translations, translated right on your Mac
+- ✂️ Cut by text: pick words, fillers and pauses in the subtitles and cut them from the video
+- 🎯 Switch 16:9 to 9:16 with automatic face / subject following
+- 🎙️ One-tap clearer, even voice
+- ⏰ Schedule batch exports; they land in the Post Planner with captions & hashtags
+- 🧰 Share your component box as a .rinocutkit file
+- 📊 Viral score for exported videos and CapCut, Premiere, Final Cut, DaVinci projects
+- 🧩 Step-by-step video templates (Shopee, reviews, storytime…): photos/videos → voiceover → text → music, with a preview before building
+- 🌐 Interface in 10 languages – switch with the globe button on the home screen
+- 🎶 Replace background music across the project – remove the clips' original music, keep the dialogue (⌥⌘M)
+- 🎨 Whole-video color in smart edit: auto, by style, or one tone for all scenes
+- 🖱️ Drag to select multiple items on the timeline, move & delete them at once
+- 🎓 Learn from viral videos: analyze, score, build with the formula
+- 🎙️ Text-to-speech voiceover + 34 viral script templates
+- 💬 Viral subtitles: big text by phrase, colored keywords, emoji
+- 📊 Viral score for TikTok, YouTube, Facebook, Instagram, Shopee
+- 🛒 Sales templates: Flash Sale, 3 Reasons to Buy, What Customers Say
+- 🎵 18 mood-based music styles, cuts synced to the beat
+- ✨ 8 new viral transitions + auto transitions for the whole video
+- ✏️ Hand-drawn emphasis stickers & 6 new text effects
+- 📐 Export once for every platform, cover images in 9 sizes
+- 📅 Posting Schedule: prime times, reminders, posting streak

@@ -1,0 +1,391 @@
+{
+ "features": [
+  {
+   "group": "Create videos",
+   "name": "Learn from a viral video",
+   "where": "Home · Left sidebar → Learn style",
+   "what": "Analyze a sample video (cut rhythm, hook, subtitles, music), score it, and build your video with the same formula."
+  },
+  {
+   "group": "Create videos",
+   "name": "Smart shorts",
+   "where": "Left sidebar → Create short · “Create Short Video” button",
+   "what": "Find the best moments of a long video and build vertical shorts with a hook, subtitles, description & hashtags, with a preview of each short."
+  },
+  {
+   "group": "Create videos",
+   "name": "Smart video edit",
+   "where": "Left sidebar → Auto edit",
+   "what": "From multiple clips + music: picks the best shots, cuts to the beat, and keeps your list order if you want."
+  },
+  {
+   "group": "Create videos",
+   "name": "Text-to-speech voiceover",
+   "where": "Left sidebar → Voiceover",
+   "what": "Reads your script in a Vietnamese voice, with word-by-word subtitles and one scene per sentence. Includes 34 viral script templates."
+  },
+  {
+   "group": "Create videos",
+   "name": "Ready-made video templates",
+   "where": "Home → Quick create from template",
+   "what": "23 templates: POV, Top 5, Before & After, Flash Sale, 3 Reasons, Storytelling… – pick photos/videos and get a vertical video."
+  },
+  {
+   "group": "Make it viral",
+   "name": "Viral score",
+   "where": "Left sidebar → Viral score · Button on the player",
+   "what": "Checks hook, length, cut rhythm, subtitles, call-to-action, covered text… for each platform, with quick-fix buttons."
+  },
+  {
+   "group": "Make it viral",
+   "name": "Hook & title suggestions",
+   "where": "Left sidebar → Hook",
+   "what": "70+ opening lines by niche, inserted into the first 3 seconds with a bold text style."
+  },
+  {
+   "group": "Make it viral",
+   "name": "Viral subtitles",
+   "where": "Subtitles panel → Viral subtitles",
+   "what": "Big text in 2–3 word chunks, highlighted keywords, auto emoji, 6 styles."
+  },
+  {
+   "group": "Make it viral",
+   "name": "Mood-based background music",
+   "where": "Audio library → Pick music by mood",
+   "what": "18 self-composed, copyright-free music styles, exactly as long as your video, with cuts synced to the beat."
+  },
+  {
+   "group": "Make it viral",
+   "name": "Auto transitions",
+   "where": "Transitions library",
+   "what": "6 transition packs, strong/soft following the music beat; 22 viral transition styles."
+  },
+  {
+   "group": "Make it viral",
+   "name": "Emphasis stickers",
+   "where": "Sticker library → Emphasis",
+   "what": "Circles, arrows, underlines, highlighters… drawn on like a real pen."
+  },
+  {
+   "group": "Make it viral",
+   "name": "Text effects",
+   "where": "Select text → Properties panel → Animation",
+   "what": "18 effects: bounce, stamp, drop, slide in, spin in, flickering neon…"
+  },
+  {
+   "group": "Make it viral",
+   "name": "Covered zones",
+   "where": "Dashed-frame icon on the player",
+   "what": "Highlights in red where TikTok, YouTube, Facebook and Shopee buttons, channel name and captions cover the video."
+  },
+  {
+   "group": "Export & post",
+   "name": "Export for all platforms",
+   "where": "Toolbar → All platforms",
+   "what": "9:16, 1:1, 4:5, 16:9 in one go – framing auto-centers on faces, and it goes straight into the Posting Schedule."
+  },
+  {
+   "group": "Export & post",
+   "name": "Cover image (thumbnail)",
+   "where": "Toolbar → Thumbnail",
+   "what": "Quick-create from the best frame + a hook line, 9 sizes (YouTube, TikTok, Shopee…)."
+  },
+  {
+   "group": "Export & post",
+   "name": "Export & post shorts",
+   "where": "Create Short panel → Export & post button",
+   "what": "Pre-copies the description & hashtags and opens the TikTok/YouTube/Facebook/Instagram/Shopee upload page."
+  },
+  {
+   "group": "Make it viral",
+   "name": "Cut by text",
+   "where": "Subtitles panel → Cut by text",
+   "what": "Click words, fillers or pauses in the subtitles to remove them; picture and sound are cut and the timeline closes up."
+  },
+  {
+   "group": "Make it viral",
+   "name": "Follow the subject",
+   "where": "Frame menu → Switch to 9:16 and follow the subject",
+   "what": "The crop follows a face or moving object when changing from landscape to portrait."
+  },
+  {
+   "group": "Make it viral",
+   "name": "Clearer, even voice",
+   "where": "Clip Properties panel → Voice noise filter",
+   "what": "Less muddy, clearer words, softer harsh “s”, evened-out loud and quiet parts."
+  },
+  {
+   "group": "Export & post",
+   "name": "Multilingual subtitles & dubbing",
+   "where": "Subtitles panel → ⋯ menu → Translate into several languages",
+   "what": "Translate on your Mac into 13 languages: export SRT, build videos, or dub the translation in time with each line."
+  },
+  {
+   "group": "Export & post",
+   "name": "Batch build & scheduling",
+   "where": "Home → Batch build",
+   "what": "Queue many videos, schedule them to run overnight, and have them land in the Post Planner when done."
+  },
+  {
+   "group": "Create videos",
+   "name": "Premium voices (API)",
+   "where": "Voiceover / Translate panel → Premium voices…",
+   "what": "Use ElevenLabs, OpenAI, Google, Azure, FPT.AI with your own API key, with sign-up steps for each service."
+  },
+  {
+   "group": "Create videos",
+   "name": "My project templates",
+   "where": "Home → My project templates · Timeline → Save project as template",
+   "what": "Save a project's style; next time just pick new videos / photos to swap in."
+  },
+  {
+   "group": "Make it viral",
+   "name": "Channel music library",
+   "where": "Timeline → Channel music library",
+   "what": "Import music you own the rights to; it measures tempo, guesses mood and suggests tracks for your video."
+  },
+  {
+   "group": "Make it viral",
+   "name": "Titles & covers A/B",
+   "where": "Editor toolbar → Titles A/B",
+   "what": "Several title options with covers to compare before posting."
+  },
+  {
+   "group": "Make it viral",
+   "name": "Identify speakers",
+   "where": "Subtitles panel → ⋯ menu → Identify speakers",
+   "what": "Separates the voices in the subtitles, colors each person, cuts by speaker and dubs each person with a different voice."
+  },
+  {
+   "group": "Make it viral",
+   "name": "Auto B-roll",
+   "where": "Command palette ⌘K → B-roll · Toolbar",
+   "what": "When the speech mentions “coffee”, “laptop”… a B-roll clip with a matching file name is placed over the main picture."
+  },
+  {
+   "group": "Make it viral",
+   "name": "Multi-camera interview cutting",
+   "where": "Identify speakers panel → Multi-camera cut",
+   "what": "One camera per person: shots switch to whoever is speaking, with one continuous audio track."
+  },
+  {
+   "group": "Export & post",
+   "name": "Team workboard",
+   "where": "Home → Team · Timeline → Send project to the team",
+   "what": "Send a project with its media through a shared folder; another Mac takes it, builds it and exports the video back to that folder."
+  },
+  {
+   "group": "Export & post",
+   "name": "Backup & restore",
+   "where": "Home → Backup",
+   "what": "Save your Component Box, templates, music, Post Planner and settings as one file (can live in iCloud Drive) and restore it on a new Mac."
+  },
+  {
+   "group": "Export & post",
+   "name": "Performance of posted videos",
+   "where": "Post Planner → Performance",
+   "what": "Enter views and likes after posting; see which length, time and category work for your channel."
+  },
+  {
+   "group": "Export & post",
+   "name": "Posting schedule & tracking",
+   "where": "Home → Posting Schedule · File menu",
+   "what": "Schedule prime-time slots, get posting reminders, mark as posted, track your posting streak."
+  },
+  {
+   "group": "Manage",
+   "name": "Filter & categorize projects",
+   "where": "Home → Your projects",
+   "what": "Filter by music, sales, shorts, TikTok, YouTube…; right-click to assign a category."
+  },
+  {
+   "group": "Manage",
+   "name": "Storage & cleanup",
+   "where": "Home → Storage",
+   "what": "See how much space projects use, and clean up temp files and unused separated-vocal files."
+  }
+ ],
+ "recipes": [
+  {
+   "emoji": "🛒",
+   "title": "Shopee / TikTok Shop product video",
+   "time": "≈ 5 min",
+   "steps": [
+    {
+     "text": "Pick the “Flash Sale – Crazy Price”, “3 Reasons to Buy” or “What Customers Say” template, then choose your product photos/videos",
+     "where": "Home → Shopee product video"
+    },
+    {
+     "text": "Edit the original price, sale price and customer quotes on each scene (click the text in the player)",
+     "where": "Player / Properties panel"
+    },
+    {
+     "text": "Change the opening hook to fit your product",
+     "where": "Left sidebar → Hook"
+    },
+    {
+     "text": "Score it for Shopee, then click “Quick fix” (adds a price tag, cart call-to-action, moves text out of covered zones)",
+     "where": "Left sidebar → Viral score"
+    },
+    {
+     "text": "Export & post: sales-style description and hashtags are pre-copied",
+     "where": "Toolbar → All platforms"
+    }
+   ]
+  },
+  {
+   "emoji": "🎙️",
+   "title": "Faceless video with voiceover",
+   "time": "≈ 3 min",
+   "steps": [
+    {
+     "text": "Choose “Text-to-speech voiceover video”",
+     "where": "Home → Featured tools"
+    },
+    {
+     "text": "Click “Viral script templates”, pick a formula, fill in your product/topic",
+     "where": "Voiceover panel"
+    },
+    {
+     "text": "Pick illustration photos/videos – each sentence becomes a scene, viral subtitles sync to the voice automatically",
+     "where": "Voiceover panel → Visuals"
+    },
+    {
+     "text": "Add background music by mood (auto-ducks when the voice plays)",
+     "where": "Audio library → Pick music by mood"
+    },
+    {
+     "text": "Add circle / arrow stickers on the key spots",
+     "where": "Sticker library → Emphasis"
+    }
+   ]
+  },
+  {
+   "emoji": "✂️",
+   "title": "Cut a long video into multiple shorts",
+   "time": "≈ 2 min",
+   "steps": [
+    {
+     "text": "Choose “Cut shorts from a long video”, pick livestream/podcast/vlog",
+     "where": "Home → Featured tools"
+    },
+    {
+     "text": "Choose the length (10–15s, 15–30s…) and platform, then click Find highlights",
+     "where": "Smart Shorts panel"
+    },
+    {
+     "text": "Preview each short, change the hook (💡 suggestion button), edit the description & hashtags",
+     "where": "Shorts list"
+    },
+    {
+     "text": "Click “Export & post” on each short – the upload page opens with the description pre-copied",
+     "where": "Each short"
+    }
+   ]
+  },
+  {
+   "emoji": "🎓",
+   "title": "Learn from a viral video",
+   "time": "≈ 3 min",
+   "steps": [
+    {
+     "text": "Download a video you like, choose “Learn from viral video”",
+     "where": "Home → Featured tools"
+    },
+    {
+     "text": "See the score and the extracted formula (cut rhythm, hook, subtitles, music)",
+     "where": "Learn from Sample Video panel"
+    },
+    {
+     "text": "Edit the hook and call-to-action, pick your clips → built with the same rhythm as the sample",
+     "where": "“Learn from this video?” section"
+    },
+    {
+     "text": "Add viral subtitles if the clip has speech",
+     "where": "Subtitles panel → Viral subtitles"
+    }
+   ]
+  },
+  {
+   "emoji": "🪄",
+   "title": "Quickly edit from multiple clips + music",
+   "time": "≈ 2 min",
+   "steps": [
+    {
+     "text": "Choose “Smart video edit”, add clips/photos (keep the order if needed)",
+     "where": "Home → Featured tools"
+    },
+    {
+     "text": "Pick a style, viral music and length → Build",
+     "where": "Smart Edit panel"
+    },
+    {
+     "text": "Apply auto transitions that follow the music beat",
+     "where": "Transitions library → Auto transitions"
+    },
+    {
+     "text": "Create a cover: click “Quick create”, save for every platform",
+     "where": "Toolbar → Thumbnail"
+    }
+   ]
+  },
+  {
+   "emoji": "📅",
+   "title": "Post consistently every day",
+   "time": "≈ 1 min/day",
+   "steps": [
+    {
+     "text": "Every exported video goes into the Posting Schedule automatically (with per-platform descriptions)",
+     "where": "Home → Posting Schedule"
+    },
+    {
+     "text": "Choose the platforms you post on, click “Auto-schedule week” – slots are placed at prime times",
+     "where": "Posting Schedule panel"
+    },
+    {
+     "text": "You get a notification when it's time – click “Post now”, then “Mark as posted” when done",
+     "where": "macOS notification / Posting Schedule"
+    },
+    {
+     "text": "Track this week's video count and your posting streak 🔥",
+     "where": "Posting Schedule panel"
+    }
+   ]
+  }
+ ],
+ "whatsNew": [
+  "👥 Team workboard: send / take build jobs through a shared folder",
+  "☁️ Back up & restore all templates, music, Post Planner and settings",
+  "🎙️ Dub with your own voice (Personal Voice or ElevenLabs clone)",
+  "🗣️ Speaker identification: color by person, cut by speaker, multi-voice dubbing",
+  "🎵 Music fits the video length automatically, joined on the beat",
+  "📦 Channel pack: share your Component Box and project templates with the whole team",
+  "🔑 Premium voices: add your ElevenLabs, OpenAI, Google, Azure or FPT.AI API key",
+  "📊 Track how posted videos perform and get tips from your own numbers",
+  "🧩 My project templates: save once, swap clips for a new video",
+  "🎼 Your channel's music library: measures tempo, suggests tracks that fit",
+  "🆚 Titles & covers A/B",
+  "🌍 Multilingual subtitles + dubbing of translations, translated right on your Mac",
+  "✂️ Cut by text: pick words, fillers and pauses in the subtitles and cut them from the video",
+  "🎯 Switch 16:9 to 9:16 with automatic face / subject following",
+  "🎙️ One-tap clearer, even voice",
+  "⏰ Schedule batch exports; they land in the Post Planner with captions & hashtags",
+  "🧰 Share your component box as a .rinocutkit file",
+  "📊 Viral score for exported videos and CapCut, Premiere, Final Cut, DaVinci projects",
+  "🧩 Step-by-step video templates (Shopee, reviews, storytime…): photos/videos → voiceover → text → music, with a preview before building",
+  "🌐 Interface in 10 languages – switch with the globe button on the home screen",
+  "🎶 Replace background music across the project – remove the clips' original music, keep the dialogue (⌥⌘M)",
+  "🎨 Whole-video color in smart edit: auto, by style, or one tone for all scenes",
+  "🖱️ Drag to select multiple items on the timeline, move & delete them at once",
+  "🎓 Learn from viral videos: analyze, score, build with the formula",
+  "🎙️ Text-to-speech voiceover + 34 viral script templates",
+  "💬 Viral subtitles: big text by phrase, colored keywords, emoji",
+  "📊 Viral score for TikTok, YouTube, Facebook, Instagram, Shopee",
+  "🛒 Sales templates: Flash Sale, 3 Reasons to Buy, What Customers Say",
+  "🎵 18 mood-based music styles, cuts synced to the beat",
+  "✨ 8 new viral transitions + auto transitions for the whole video",
+  "✏️ Hand-drawn emphasis stickers & 6 new text effects",
+  "📐 Export once for every platform, cover images in 9 sizes",
+  "📅 Posting Schedule: prime times, reminders, posting streak"
+ ]
+}

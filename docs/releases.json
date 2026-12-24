@@ -1,0 +1,17 @@
+{
+  "repo": "iptvlistingpro-eng/rinocutpro",
+  "releases": [
+    {
+      "version": "1.0",
+      "tag": "v1.0",
+      "date": "2026-12-24",
+      "file": "RinoCut-Pro-1.0.dmg",
+      "sha256": "f906664ccd21c18289e711fa9a04aa549b4fa5817105e96da14b228fedf8a4d8",
+      "size_mb": 14.5,
+      "min_macos": "14.0",
+      "arch": "Apple Silicon (arm64)",
+      "notarized": false,
+      "notes": "First public build. Signed with a Developer ID certificate (not yet notarized by Apple: see the install guide)."
+    }
+  ]
+}
