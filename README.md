@@ -4,7 +4,7 @@
 
 A native video editor for creators: smart editing, viral-ready shorts, voiceover, karaoke, multi-platform posting tools and 4K export. Everything runs on your Mac.
 
-**Latest version: 1.0** · [Download RinoCut-Pro-1.0.dmg](https://github.com/iptvlistingpro-eng/rinocutpro/releases/download/v1.0/RinoCut-Pro-1.0.dmg) · [Website & guide](https://iptvlistingpro-eng.github.io/rinocutpro/) · [User guide](GUIDE.md) · [Changelog](CHANGELOG.md)
+**Latest version: 1.1** · [Download RinoCut-Pro-1.1.dmg](https://github.com/iptvlistingpro-eng/rinocutpro/releases/download/v1.1/RinoCut-Pro-1.1.dmg) · [Website & guide](https://iptvlistingpro-eng.github.io/rinocutpro/) · [User guide](GUIDE.md) · [Changelog](CHANGELOG.md)
 
 ## Requirements
 - macOS 14 (Sonoma) or newer
@@ -12,7 +12,7 @@ A native video editor for creators: smart editing, viral-ready shorts, voiceover
 - About 50 MB of free disk space for the app; optional AI add-ons download more (see below)
 
 ## Install
-1. Download **RinoCut-Pro-1.0.dmg** from the [latest release](https://github.com/iptvlistingpro-eng/rinocutpro/releases/latest).
+1. Download **RinoCut-Pro-1.1.dmg** from the [latest release](https://github.com/iptvlistingpro-eng/rinocutpro/releases/latest).
 2. Open the DMG and drag **RinoCut Pro** into the **Applications** folder.
 3. Open RinoCut Pro from Applications (see the note below for the first launch).
 4. Pick your language in the toolbar (globe icon) if you want something other than your system language.
@@ -25,11 +25,12 @@ Builds marked *not notarized* are signed with a Developer ID certificate but hav
 - In Terminal run: `xattr -dr com.apple.quarantine "/Applications/RinoCut Pro.app"`
 You only need to do this once per downloaded version.
 
-To verify the download, compare its checksum with the one in the table: `shasum -a 256 RinoCut-Pro-1.0.dmg`
+To verify the download, compare its checksum with the one in the table: `shasum -a 256 RinoCut-Pro-1.1.dmg`
 
 ## All versions
 | Version | Date | Download | macOS | Chip | Notarized | SHA-256 |
 |---|---|---|---|---|---|---|
+| 1.1 | 2026-12-24 | [RinoCut-Pro-1.1.dmg](https://github.com/iptvlistingpro-eng/rinocutpro/releases/download/v1.1/RinoCut-Pro-1.1.dmg) (16.4 MB) | 14.0+ | Apple Silicon (arm64) | No | `271f24812858c9ff…` |
 | 1.0 | 2026-12-24 | [RinoCut-Pro-1.0.dmg](https://github.com/iptvlistingpro-eng/rinocutpro/releases/download/v1.0/RinoCut-Pro-1.0.dmg) (14.5 MB) | 14.0+ | Apple Silicon (arm64) | No | `f906664ccd21c182…` |
 
 ## What it does

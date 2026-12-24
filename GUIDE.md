@@ -1,6 +1,6 @@
 # RinoCut Pro — User guide
 
-Latest version: **1.0** · [Download](https://github.com/iptvlistingpro-eng/rinocutpro/releases/download/v1.0/RinoCut-Pro-1.0.dmg) · [All versions](https://iptvlistingpro-eng.github.io/rinocutpro/)
+Latest version: **1.1** · [Download](https://github.com/iptvlistingpro-eng/rinocutpro/releases/download/v1.1/RinoCut-Pro-1.1.dmg) · [All versions](https://iptvlistingpro-eng.github.io/rinocutpro/)
 
 ## 1. Requirements
 - macOS 14 (Sonoma) or newer
@@ -8,7 +8,7 @@ Latest version: **1.0** · [Download](https://github.com/iptvlistingpro-eng/rino
 - About 50 MB of free disk space for the app; optional AI add-ons download more (see below)
 
 ## 2. Install
-1. Download **RinoCut-Pro-1.0.dmg** from the [latest release](https://github.com/iptvlistingpro-eng/rinocutpro/releases/latest).
+1. Download **RinoCut-Pro-1.1.dmg** from the [latest release](https://github.com/iptvlistingpro-eng/rinocutpro/releases/latest).
 2. Open the DMG and drag **RinoCut Pro** into the **Applications** folder.
 3. Open RinoCut Pro from Applications (see the note below for the first launch).
 4. Pick your language in the toolbar (globe icon) if you want something other than your system language.
@@ -21,7 +21,7 @@ Builds marked *not notarized* are signed with a Developer ID certificate but hav
 - In Terminal run: `xattr -dr com.apple.quarantine "/Applications/RinoCut Pro.app"`
 You only need to do this once per downloaded version.
 
-To verify the download, compare its checksum with the one in the table: `shasum -a 256 RinoCut-Pro-1.0.dmg`
+To verify the download, compare its checksum with the one in the table: `shasum -a 256 RinoCut-Pro-1.1.dmg`
 
 ## 3. Optional add-ons and permissions
 - **Offline Whisper subtitles** and **Demucs vocal separation** are optional add-ons installed from inside the app (Python 3 required). They download several hundred MB once and run entirely on your Mac.

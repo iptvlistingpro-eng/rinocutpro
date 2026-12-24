@@ -1,5 +1,20 @@
 # Changelog
 
+## 1.1 — 2026-12-24
+
+Custom file icons, smarter project covers on the Home screen, and removal of legacy VeloCut support. Signed with a Developer ID certificate (not yet notarized by Apple: see the install guide).
+
+- Download: [RinoCut-Pro-1.1.dmg](https://github.com/iptvlistingpro-eng/rinocutpro/releases/download/v1.1/RinoCut-Pro-1.1.dmg)
+- SHA-256: `271f24812858c9ffa8a12b0748c60863b481b4e98a65bb77ea7d3393405c765d`
+- Requires macOS 14.0+ · Apple Silicon (arm64) · Notarized: no
+
+**Highlights**
+
+- New icons for RinoCut files: projects (.rinocut), backups (.rinocutbackup) and shared kits (.rinocutkit). Project files no longer look like plain-text documents in Finder.
+- Project covers on the Home screen now use the cover you set in the Thumbnail panel, or a thumbnail saved next to the project (<project>_thumb_<platform>.jpg/png).
+- Projects without a cover show a featured frame from the body of the video instead of the first frame, so projects that share the same intro no longer look identical.
+- Removed support for the legacy VeloCut format: .velocut files no longer open (rename them to .rinocut) and the one-time VeloCut data migration is gone.
+
 ## 1.0 — 2026-12-24
 
 First public build. Signed with a Developer ID certificate (not yet notarized by Apple: see the install guide).
@@ -8,7 +23,7 @@ First public build. Signed with a Developer ID certificate (not yet notarized by
 - SHA-256: `f906664ccd21c18289e711fa9a04aa549b4fa5817105e96da14b228fedf8a4d8`
 - Requires macOS 14.0+ · Apple Silicon (arm64) · Notarized: no
 
-**Highlights of this build**
+**Highlights**
 
 - 👥 Team workboard: send / take build jobs through a shared folder
 - ☁️ Back up & restore all templates, music, Post Planner and settings

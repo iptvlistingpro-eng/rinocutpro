@@ -132,7 +132,9 @@ Step-by-step recipes taken from the in-app guide (Home → More → Guide).
 cl = ["# Changelog\n"]
 for r in R:
     cl.append(f"## {r['version']} — {r['date']}\n\n{r['notes']}\n\n- Download: [{r['file']}]({url(r)})\n- SHA-256: `{r['sha256']}`\n- Requires macOS {r['min_macos']}+ · {r['arch']} · Notarized: {'yes' if r['notarized'] else 'no'}\n")
-    if r is L: cl.append("**Highlights of this build**\n\n" + "\n".join("- " + x for x in C["whatsNew"]) + "\n")
+    hl = r.get("highlights")
+    if hl == "whatsNew": hl = C["whatsNew"]
+    if hl: cl.append("**Highlights**\n\n" + "\n".join("- " + x for x in hl) + "\n")
 (ROOT / "README.md").write_text(readme); (ROOT / "GUIDE.md").write_text(guide); (ROOT / "CHANGELOG.md").write_text("\n".join(cl))
 
 # ---------- website ----------
@@ -142,7 +144,11 @@ def inline(t):
     t = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", t); t = re.sub(r"`(.+?)`", r"<code>\1</code>", t)
     t = re.sub(r"\*(.+?)\*", r"<i>\1</i>", t); return t
 vers = "".join(f"<tr><td><b>{e(r['version'])}</b></td><td>{e(r['date'])}</td><td>{e(r['arch'])}</td><td>macOS {e(r['min_macos'])}+</td><td>{'Yes' if r['notarized'] else 'No'}</td><td>{r['size_mb']} MB</td><td><a class='btn sm' href='{url(r)}'>Download</a></td><td class='mono'>{r['sha256'][:12]}…</td></tr>" for r in R)
-notes = "".join(f"<li><b>{e(r['version'])}</b> — {inline(r['notes'])}</li>" for r in R)
+def _hl(r):
+    h = r.get("highlights")
+    if not h or h == "whatsNew": return ""
+    return "<ul>" + "".join(f"<li>{e(x)}</li>" for x in h) + "</ul>"
+notes = "".join(f"<li><b>{e(r['version'])}</b> — {inline(r['notes'])}{_hl(r)}</li>" for r in R)
 feat = ""
 for g in groups:
     feat += f"<h3>{e(g)}</h3><div class='grid'>" + "".join(f"<div class='card'><h4>{e(f['name'])}</h4><p>{e(f['what'])}</p><small>{e(f['where'])}</small></div>" for f in C['features'] if f['group']==g) + "</div>"
