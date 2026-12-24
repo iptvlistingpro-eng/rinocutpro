@@ -2,11 +2,11 @@
 
 ## 1.1 — 2026-12-24
 
-Custom file icons, smarter project covers on the Home screen, and removal of legacy VeloCut support. Signed with a Developer ID certificate (not yet notarized by Apple: see the install guide).
+Custom file icons, smarter project covers on the Home screen, and removal of legacy VeloCut support. Signed and notarized by Apple: it opens normally on first launch.
 
 - Download: [RinoCut-Pro-1.1.dmg](https://github.com/iptvlistingpro-eng/rinocutpro/releases/download/v1.1/RinoCut-Pro-1.1.dmg)
-- SHA-256: `271f24812858c9ffa8a12b0748c60863b481b4e98a65bb77ea7d3393405c765d`
-- Requires macOS 14.0+ · Apple Silicon (arm64) · Notarized: no
+- SHA-256: `a3b7ebbf634ad5bca63cde6046296bed9c805aa95b24c642d61d995faaa67e04`
+- Requires macOS 14.0+ · Apple Silicon (arm64) · Notarized: yes
 
 **Highlights**
 
