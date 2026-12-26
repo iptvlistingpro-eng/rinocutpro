@@ -5,7 +5,7 @@
 Smart editing with previews, many video variants from one media library, flip / reverse clips, and several editing fixes. Signed and notarized by Apple.
 
 - Download: [RinoCut-Pro-1.2.dmg](https://github.com/iptvlistingpro-eng/rinocutpro/releases/download/v1.2/RinoCut-Pro-1.2.dmg)
-- SHA-256: `21f8adc54228dad5960fc886c4f1bf30f6bc0833a41e5128ecd4046df091275b`
+- SHA-256: `dc42f464eae3ebf4b25716e8b74609800b9d504218423121c07d298a89231008`
 - Requires macOS 14.0+ · Apple Silicon (arm64) · Notarized: yes
 
 **Highlights**
@@ -21,6 +21,7 @@ Smart editing with previews, many video variants from one media library, flip / 
 - Fixed the app quitting when opening the preview in Many video variants and Smart editing; the variants window now lists the added media and lets you remove each file.
 - Smart editing: new option "One scene per video" uses each video once, whole, in list order, without splitting it at cuts or removing silences.
 - Smart editing no longer uses short sound effects (for example sfx-pop.wav) as background music.
+- Fixed the preview getting stuck on a black frame at a hidden clip: playback now runs straight into the next clip.
 
 ## 1.1 — 2026-12-24
 
