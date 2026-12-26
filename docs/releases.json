@@ -6,8 +6,8 @@
       "tag": "v1.2",
       "date": "2026-12-26",
       "file": "RinoCut-Pro-1.2.dmg",
-      "sha256": "3e6c6fbd48574f80405b0aa9070f2f7c2fad1241c1b14d1a92673b0f9173aaff",
-      "size_mb": 17.4,
+      "sha256": "b96926d2fb782d1387743e9676f2f8f9339972f17fa231760961b7144455ed37",
+      "size_mb": 17.5,
       "min_macos": "14.0",
       "arch": "Apple Silicon (arm64)",
       "notarized": true,
@@ -20,7 +20,8 @@
         "Hidden video clips are now skipped instead of showing black: subtitles, text and music inside that stretch are skipped too, and the export closes the gap.",
         "Subtitles follow clip and audio edits, with a one-click Re-sync button on the subtitle row.",
         "Text templates: preview before adding, add the same label several times, favorites, and hide items you never use.",
-        "Fixes: subtitle offset with intros, picture / sound drift on slowed clips, and the chosen music being ignored in smart builds."
+        "Fixes: subtitle offset with intros, picture / sound drift on slowed clips, and the chosen music being ignored in smart builds.",
+        "Fixed the app quitting when opening the preview in Many video variants and Smart editing; the variants window now lists the added media and lets you remove each file."
       ]
     },
     {
