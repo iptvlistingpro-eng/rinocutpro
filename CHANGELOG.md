@@ -1,5 +1,23 @@
 # Changelog
 
+## 1.2 — 2026-12-26
+
+Smart editing with previews, many video variants from one media library, flip / reverse clips, and several editing fixes. Signed and notarized by Apple.
+
+- Download: [RinoCut-Pro-1.2.dmg](https://github.com/iptvlistingpro-eng/rinocutpro/releases/download/v1.2/RinoCut-Pro-1.2.dmg)
+- SHA-256: `11ef047f92ba2a5038b9f6222756bcbde30c9926cf63f9499dc7b15c49c4d39d`
+- Requires macOS 14.0+ · Apple Silicon (arm64) · Notarized: yes
+
+**Highlights**
+
+- Smart editing: drop videos, photos, music and subtitles and get several edit plans with a live preview; a Re-edit button on the timeline reloads the same files.
+- Many video variants: keep the same music and lyrics and change the visuals to get different videos from one media library, with an overlap meter, optional video audio and optional mirrored shots.
+- Flip (mirror) horizontally / vertically and reverse playback (picture and sound) for any video clip.
+- Hidden video clips are now skipped instead of showing black: subtitles, text and music inside that stretch are skipped too, and the export closes the gap.
+- Subtitles follow clip and audio edits, with a one-click Re-sync button on the subtitle row.
+- Text templates: preview before adding, add the same label several times, favorites, and hide items you never use.
+- Fixes: subtitle offset with intros, picture / sound drift on slowed clips, and the chosen music being ignored in smart builds.
+
 ## 1.1 — 2026-12-24
 
 Custom file icons, smarter project covers on the Home screen, and removal of legacy VeloCut support. Signed and notarized by Apple: it opens normally on first launch.

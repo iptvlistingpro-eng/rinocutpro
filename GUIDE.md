@@ -1,6 +1,6 @@
 # RinoCut Pro — User guide
 
-Latest version: **1.1** · [Download](https://github.com/iptvlistingpro-eng/rinocutpro/releases/download/v1.1/RinoCut-Pro-1.1.dmg) · [All versions](https://iptvlistingpro-eng.github.io/rinocutpro/)
+Latest version: **1.2** · [Download](https://github.com/iptvlistingpro-eng/rinocutpro/releases/download/v1.2/RinoCut-Pro-1.2.dmg) · [All versions](https://iptvlistingpro-eng.github.io/rinocutpro/)
 
 ## 1. Requirements
 - macOS 14 (Sonoma) or newer
@@ -8,7 +8,7 @@ Latest version: **1.1** · [Download](https://github.com/iptvlistingpro-eng/rino
 - About 50 MB of free disk space for the app; optional AI add-ons download more (see below)
 
 ## 2. Install
-1. Download **RinoCut-Pro-1.1.dmg** from the [latest release](https://github.com/iptvlistingpro-eng/rinocutpro/releases/latest).
+1. Download **RinoCut-Pro-1.2.dmg** from the [latest release](https://github.com/iptvlistingpro-eng/rinocutpro/releases/latest).
 2. Open the DMG and drag **RinoCut Pro** into the **Applications** folder.
 3. Open RinoCut Pro from Applications (see the note below for the first launch).
 4. Pick your language in the toolbar (globe icon) if you want something other than your system language.
@@ -21,7 +21,7 @@ Builds marked *not notarized* are signed with a Developer ID certificate but hav
 - In Terminal run: `xattr -dr com.apple.quarantine "/Applications/RinoCut Pro.app"`
 You only need to do this once per downloaded version.
 
-To verify the download, compare its checksum with the one in the table: `shasum -a 256 RinoCut-Pro-1.1.dmg`
+To verify the download, compare its checksum with the one in the table: `shasum -a 256 RinoCut-Pro-1.2.dmg`
 
 ## 3. Optional add-ons and permissions
 - **Offline Whisper subtitles** and **Demucs vocal separation** are optional add-ons installed from inside the app (Python 3 required). They download several hundred MB once and run entirely on your Mac.
@@ -126,6 +126,10 @@ Step-by-step recipes taken from the in-app guide (Home → More → Guide).
   *Where:* Voiceover / Translate panel → Premium voices…
 - **My project templates** — Save a project's style; next time just pick new videos / photos to swap in.  
   *Where:* Home → My project templates · Timeline → Save project as template
+- **Smart editing (Smart Director)** — Drop all your videos, photos, music and subtitle files; the app analyzes them, suggests several edit plans, lets you preview each one, and builds the one you pick. “Re-edit” on the timeline reloads the same files for another plan.  
+  *Where:* Home card · Left sidebar → Smart editing · ⌘K
+- **Many video variants** — From one media library and one or more music / dialogue tracks, make several videos that keep the same music and lyrics but differ in visuals (scene order, style, color, zoom, optional mirrored shots). Shows how much the videos overlap, and can save or export them all.  
+  *Where:* Home card · Variants button in the editor · ⌥⌘V
 
 ### Make it viral
 
@@ -189,6 +193,11 @@ Step-by-step recipes taken from the in-app guide (Home → More → Guide).
   *Where:* Home → Your projects
 - **Storage & cleanup** — See how much space projects use, and clean up temp files and unused separated-vocal files.  
   *Where:* Home → Storage
+
+### Edit
+
+- **Flip, mirror and reverse** — Mirror a clip horizontally or vertically, or play it backwards (picture and sound); press again to return to the original.  
+  *Where:* Properties → Flip & reverse · right-click a clip · ⌘K
 
 ## 6. FAQ
 **Does it upload my videos?**  

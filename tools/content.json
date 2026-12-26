@@ -203,6 +203,24 @@
    "name": "Storage & cleanup",
    "where": "Home → Storage",
    "what": "See how much space projects use, and clean up temp files and unused separated-vocal files."
+  },
+  {
+   "group": "Create videos",
+   "name": "Smart editing (Smart Director)",
+   "where": "Home card · Left sidebar → Smart editing · ⌘K",
+   "what": "Drop all your videos, photos, music and subtitle files; the app analyzes them, suggests several edit plans, lets you preview each one, and builds the one you pick. “Re-edit” on the timeline reloads the same files for another plan."
+  },
+  {
+   "group": "Create videos",
+   "name": "Many video variants",
+   "where": "Home card · Variants button in the editor · ⌥⌘V",
+   "what": "From one media library and one or more music / dialogue tracks, make several videos that keep the same music and lyrics but differ in visuals (scene order, style, color, zoom, optional mirrored shots). Shows how much the videos overlap, and can save or export them all."
+  },
+  {
+   "group": "Edit",
+   "name": "Flip, mirror and reverse",
+   "where": "Properties → Flip & reverse · right-click a clip · ⌘K",
+   "what": "Mirror a clip horizontally or vertically, or play it backwards (picture and sound); press again to return to the original."
   }
  ],
  "recipes": [
