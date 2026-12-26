@@ -128,7 +128,7 @@ Step-by-step recipes taken from the in-app guide (Home → More → Guide).
   *Where:* Home → My project templates · Timeline → Save project as template
 - **Smart editing (Smart Director)** — Drop all your videos, photos, music and subtitle files; the app analyzes them, suggests several edit plans, lets you preview each one, and builds the one you pick. “Re-edit” on the timeline reloads the same files for another plan.  
   *Where:* Home card · Left sidebar → Smart editing · ⌘K
-- **Many video variants** — From one media library and one or more music / dialogue tracks, make several videos that keep the same music and lyrics but differ in visuals (scene order, style, color, zoom, optional mirrored shots). Shows how much the videos overlap, and can save or export them all.  
+- **Many video variants** — From one media library and one or more music / dialogue tracks, make several videos that keep the same music and lyrics but differ in visuals (scene order, style, color, zoom, optional mirrored shots). Shows how much the videos overlap, and can save or export them all. Music can come from your files, from the app's music library, or be left out to keep only the clips' original audio.  
   *Where:* Home card · Variants button in the editor · ⌥⌘V
 
 ### Make it viral

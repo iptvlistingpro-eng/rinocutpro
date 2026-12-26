@@ -214,7 +214,7 @@
    "group": "Create videos",
    "name": "Many video variants",
    "where": "Home card · Variants button in the editor · ⌥⌘V",
-   "what": "From one media library and one or more music / dialogue tracks, make several videos that keep the same music and lyrics but differ in visuals (scene order, style, color, zoom, optional mirrored shots). Shows how much the videos overlap, and can save or export them all."
+   "what": "From one media library and one or more music / dialogue tracks, make several videos that keep the same music and lyrics but differ in visuals (scene order, style, color, zoom, optional mirrored shots). Shows how much the videos overlap, and can save or export them all. Music can come from your files, from the app's music library, or be left out to keep only the clips' original audio."
   },
   {
    "group": "Edit",
