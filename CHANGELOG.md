@@ -1,5 +1,22 @@
 # Changelog
 
+## 1.3 — 2026-12-28
+
+New Beauty tab: skin and face retouching, accessories that follow faces, funny faces, festive scene effects and new color filters. Signed and notarized by Apple.
+
+- Download: [RinoCut-Pro-1.3.dmg](https://github.com/iptvlistingpro-eng/rinocutpro/releases/download/v1.3/RinoCut-Pro-1.3.dmg)
+- SHA-256: `1cdad44f6af489c16c9d0d12b52fa3d1b32fef843caea10b63dd296fdae1006e`
+- Requires macOS 14.0+ · Apple Silicon (arm64) · Notarized: yes
+
+**Highlights**
+
+- New Beauty tab: smooth and brighten skin, blush, lipstick, bigger eyes, slimmer face, V-line chin, slimmer nose and body, with 6 one-tap looks. Everything is computed on your Mac.
+- 36 accessories that follow faces as they move: sunglasses, Santa hat, conical hat, crown, cat and bunny ears, moustache, face mask and more.
+- 12 funny faces: sparkling big eyes, cute, chubby baby, big mouth, alien…, with an adjustable amount.
+- 29 scene effects for one clip or the whole video: snow, Christmas, fireworks, Lunar New Year blossoms, lucky envelopes, Mid-Autumn, birthday, summer beach, falling leaves and more, with density and speed controls.
+- 12 new color filters (Peach skin, Milky skin, Tasty food, Cozy Christmas, Festive red…), a strength slider for every filter, and previews on your own clip.
+- Good to know: faces are analyzed the first time you use these effects on a clip. When a face turns away or cannot be recognized for a moment, face effects disappear until it is visible again.
+
 ## 1.2 — 2026-12-26
 
 Smart editing with previews, many video variants from one media library, flip / reverse clips, and several editing fixes. Signed and notarized by Apple.

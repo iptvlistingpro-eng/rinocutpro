@@ -4,7 +4,7 @@
 
 A native video editor for creators: smart editing, viral-ready shorts, voiceover, karaoke, multi-platform posting tools and 4K export. Everything runs on your Mac.
 
-**Latest version: 1.2** · [Download RinoCut-Pro-1.2.dmg](https://github.com/iptvlistingpro-eng/rinocutpro/releases/download/v1.2/RinoCut-Pro-1.2.dmg) · [Website & guide](https://iptvlistingpro-eng.github.io/rinocutpro/) · [User guide](GUIDE.md) · [Changelog](CHANGELOG.md)
+**Latest version: 1.3** · [Download RinoCut-Pro-1.3.dmg](https://github.com/iptvlistingpro-eng/rinocutpro/releases/download/v1.3/RinoCut-Pro-1.3.dmg) · [Website & guide](https://iptvlistingpro-eng.github.io/rinocutpro/) · [User guide](GUIDE.md) · [Changelog](CHANGELOG.md)
 
 ## Requirements
 - macOS 14 (Sonoma) or newer
@@ -12,7 +12,7 @@ A native video editor for creators: smart editing, viral-ready shorts, voiceover
 - About 50 MB of free disk space for the app; optional AI add-ons download more (see below)
 
 ## Install
-1. Download **RinoCut-Pro-1.2.dmg** from the [latest release](https://github.com/iptvlistingpro-eng/rinocutpro/releases/latest).
+1. Download **RinoCut-Pro-1.3.dmg** from the [latest release](https://github.com/iptvlistingpro-eng/rinocutpro/releases/latest).
 2. Open the DMG and drag **RinoCut Pro** into the **Applications** folder.
 3. Open RinoCut Pro from Applications (see the note below for the first launch).
 4. Pick your language in the toolbar (globe icon) if you want something other than your system language.
@@ -25,11 +25,12 @@ Builds marked *not notarized* are signed with a Developer ID certificate but hav
 - In Terminal run: `xattr -dr com.apple.quarantine "/Applications/RinoCut Pro.app"`
 You only need to do this once per downloaded version.
 
-To verify the download, compare its checksum with the one in the table: `shasum -a 256 RinoCut-Pro-1.2.dmg`
+To verify the download, compare its checksum with the one in the table: `shasum -a 256 RinoCut-Pro-1.3.dmg`
 
 ## All versions
 | Version | Date | Download | macOS | Chip | Notarized | SHA-256 |
 |---|---|---|---|---|---|---|
+| 1.3 | 2026-12-28 | [RinoCut-Pro-1.3.dmg](https://github.com/iptvlistingpro-eng/rinocutpro/releases/download/v1.3/RinoCut-Pro-1.3.dmg) (18.6 MB) | 14.0+ | Apple Silicon (arm64) | Yes | `1cdad44f6af489c1…` |
 | 1.2 | 2026-12-26 | [RinoCut-Pro-1.2.dmg](https://github.com/iptvlistingpro-eng/rinocutpro/releases/download/v1.2/RinoCut-Pro-1.2.dmg) (17.7 MB) | 14.0+ | Apple Silicon (arm64) | Yes | `dc42f464eae3ebf4…` |
 | 1.1 | 2026-12-24 | [RinoCut-Pro-1.1.dmg](https://github.com/iptvlistingpro-eng/rinocutpro/releases/download/v1.1/RinoCut-Pro-1.1.dmg) (16.4 MB) | 14.0+ | Apple Silicon (arm64) | Yes | `a3b7ebbf634ad5bc…` |
 | 1.0 | 2026-12-24 | [RinoCut-Pro-1.0.dmg](https://github.com/iptvlistingpro-eng/rinocutpro/releases/download/v1.0/RinoCut-Pro-1.0.dmg) (14.5 MB) | 14.0+ | Apple Silicon (arm64) | No | `f906664ccd21c182…` |
@@ -124,6 +125,19 @@ To verify the download, compare its checksum with the one in the table: `shasum 
 
 - **Flip, mirror and reverse** — Mirror a clip horizontally or vertically, or play it backwards (picture and sound); press again to return to the original.  
   *Where:* Properties → Flip & reverse · right-click a clip · ⌘K
+
+### Beauty & effects
+
+- **Beauty retouch** — Smooth skin, blush, lipstick, bigger eyes, slimmer face and body; 6 one-tap looks or fine sliders.  
+  *Where:* Left sidebar → Beauty → Beauty
+- **Face accessories** — 36 glasses, hats, animal ears and more that follow each face.  
+  *Where:* Left sidebar → Beauty → Accessories
+- **Funny faces** — 12 playful distortions, from cute big eyes to alien.  
+  *Where:* Left sidebar → Beauty → Funny faces
+- **Scenes & festivals** — 29 animated effects: snow, Christmas, New Year, Lunar New Year, birthday, summer, autumn…  
+  *Where:* Left sidebar → Beauty → Scenes & festivals
+- **Filters with strength** — Skin, scenery, holiday and film looks previewed on your own clip, with a strength slider.  
+  *Where:* Left sidebar → Beauty → Filter
 
 ## Languages
 English, Tiếng Việt, 简体中文, Español, Português (Brasil), हिन्दी, Bahasa Indonesia, 日本語, 한국어, ไทย

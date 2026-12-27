@@ -221,6 +221,36 @@
    "name": "Flip, mirror and reverse",
    "where": "Properties → Flip & reverse · right-click a clip · ⌘K",
    "what": "Mirror a clip horizontally or vertically, or play it backwards (picture and sound); press again to return to the original."
+  },
+  {
+   "group": "Beauty & effects",
+   "name": "Beauty retouch",
+   "where": "Left sidebar → Beauty → Beauty",
+   "what": "Smooth skin, blush, lipstick, bigger eyes, slimmer face and body; 6 one-tap looks or fine sliders."
+  },
+  {
+   "group": "Beauty & effects",
+   "name": "Face accessories",
+   "where": "Left sidebar → Beauty → Accessories",
+   "what": "36 glasses, hats, animal ears and more that follow each face."
+  },
+  {
+   "group": "Beauty & effects",
+   "name": "Funny faces",
+   "where": "Left sidebar → Beauty → Funny faces",
+   "what": "12 playful distortions, from cute big eyes to alien."
+  },
+  {
+   "group": "Beauty & effects",
+   "name": "Scenes & festivals",
+   "where": "Left sidebar → Beauty → Scenes & festivals",
+   "what": "29 animated effects: snow, Christmas, New Year, Lunar New Year, birthday, summer, autumn…"
+  },
+  {
+   "group": "Beauty & effects",
+   "name": "Filters with strength",
+   "where": "Left sidebar → Beauty → Filter",
+   "what": "Skin, scenery, holiday and film looks previewed on your own clip, with a strength slider."
   }
  ],
  "recipes": [

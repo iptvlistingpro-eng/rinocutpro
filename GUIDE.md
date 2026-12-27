@@ -1,6 +1,6 @@
 # RinoCut Pro — User guide
 
-Latest version: **1.2** · [Download](https://github.com/iptvlistingpro-eng/rinocutpro/releases/download/v1.2/RinoCut-Pro-1.2.dmg) · [All versions](https://iptvlistingpro-eng.github.io/rinocutpro/)
+Latest version: **1.3** · [Download](https://github.com/iptvlistingpro-eng/rinocutpro/releases/download/v1.3/RinoCut-Pro-1.3.dmg) · [All versions](https://iptvlistingpro-eng.github.io/rinocutpro/)
 
 ## 1. Requirements
 - macOS 14 (Sonoma) or newer
@@ -8,7 +8,7 @@ Latest version: **1.2** · [Download](https://github.com/iptvlistingpro-eng/rino
 - About 50 MB of free disk space for the app; optional AI add-ons download more (see below)
 
 ## 2. Install
-1. Download **RinoCut-Pro-1.2.dmg** from the [latest release](https://github.com/iptvlistingpro-eng/rinocutpro/releases/latest).
+1. Download **RinoCut-Pro-1.3.dmg** from the [latest release](https://github.com/iptvlistingpro-eng/rinocutpro/releases/latest).
 2. Open the DMG and drag **RinoCut Pro** into the **Applications** folder.
 3. Open RinoCut Pro from Applications (see the note below for the first launch).
 4. Pick your language in the toolbar (globe icon) if you want something other than your system language.
@@ -21,7 +21,7 @@ Builds marked *not notarized* are signed with a Developer ID certificate but hav
 - In Terminal run: `xattr -dr com.apple.quarantine "/Applications/RinoCut Pro.app"`
 You only need to do this once per downloaded version.
 
-To verify the download, compare its checksum with the one in the table: `shasum -a 256 RinoCut-Pro-1.2.dmg`
+To verify the download, compare its checksum with the one in the table: `shasum -a 256 RinoCut-Pro-1.3.dmg`
 
 ## 3. Optional add-ons and permissions
 - **Offline Whisper subtitles** and **Demucs vocal separation** are optional add-ons installed from inside the app (Python 3 required). They download several hundred MB once and run entirely on your Mac.
@@ -198,6 +198,19 @@ Step-by-step recipes taken from the in-app guide (Home → More → Guide).
 
 - **Flip, mirror and reverse** — Mirror a clip horizontally or vertically, or play it backwards (picture and sound); press again to return to the original.  
   *Where:* Properties → Flip & reverse · right-click a clip · ⌘K
+
+### Beauty & effects
+
+- **Beauty retouch** — Smooth skin, blush, lipstick, bigger eyes, slimmer face and body; 6 one-tap looks or fine sliders.  
+  *Where:* Left sidebar → Beauty → Beauty
+- **Face accessories** — 36 glasses, hats, animal ears and more that follow each face.  
+  *Where:* Left sidebar → Beauty → Accessories
+- **Funny faces** — 12 playful distortions, from cute big eyes to alien.  
+  *Where:* Left sidebar → Beauty → Funny faces
+- **Scenes & festivals** — 29 animated effects: snow, Christmas, New Year, Lunar New Year, birthday, summer, autumn…  
+  *Where:* Left sidebar → Beauty → Scenes & festivals
+- **Filters with strength** — Skin, scenery, holiday and film looks previewed on your own clip, with a strength slider.  
+  *Where:* Left sidebar → Beauty → Filter
 
 ## 6. FAQ
 **Does it upload my videos?**  
