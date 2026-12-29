@@ -2,14 +2,18 @@
 
 ## 1.3 — 2026-12-28
 
-New Beauty tab: skin and face retouching, accessories that follow faces, funny faces, festive scene effects and new color filters. Signed and notarized by Apple.
+New Beauty tab, music videos from audio files, and a new home screen with quick ways to start. Signed and notarized by Apple.
 
 - Download: [RinoCut-Pro-1.3.dmg](https://github.com/iptvlistingpro-eng/rinocutpro/releases/download/v1.3/RinoCut-Pro-1.3.dmg)
-- SHA-256: `1cdad44f6af489c16c9d0d12b52fa3d1b32fef843caea10b63dd296fdae1006e`
+- SHA-256: `fc60c9f61118bacf5809fd9d86f035cb4a52abe83cb71c5a5acb450bf292f1d3`
 - Requires macOS 14.0+ · Apple Silicon (arm64) · Notarized: yes
 
 **Highlights**
 
+- New home screen: drop videos, photos and music on the New project card, then create the project, get edit suggestions, or use Quick build. Your projects come next, and tools are grouped into folders.
+- Quick build: joins your files in order, cuts black screens, frozen or blurry pictures and long silences between sentences, and evens out the colors. One undo brings everything back.
+- Music video from audio files: albums, song lists or multi-song karaoke with cover art, a spinning record, sound waves and lyrics from subtitle files (SRT, LRC, VTT, ASS).
+- Karaoke: when you already have a subtitle file, the app uses its timing and no longer separates the vocals first.
 - New Beauty tab: smooth and brighten skin, blush, lipstick, bigger eyes, slimmer face, V-line chin, slimmer nose and body, with 6 one-tap looks. Everything is computed on your Mac.
 - 36 accessories that follow faces as they move: sunglasses, Santa hat, conical hat, crown, cat and bunny ears, moustache, face mask and more.
 - 12 funny faces: sparkling big eyes, cute, chubby baby, big mouth, alien…, with an adjustable amount.

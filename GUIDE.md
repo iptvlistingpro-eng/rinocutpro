@@ -112,6 +112,10 @@ Step-by-step recipes taken from the in-app guide (Home → More → Guide).
 
 ### Create videos
 
+- **Quick build** — Drop files on the home screen and get a first cut: joined in order, useless parts (black screen, frozen or blurry picture, long silences) removed, colors evened out.  
+  *Where:* Home → New project card → Quick build
+- **Music video from audio files** — Turn songs into an album, a song list or a multi-song karaoke video with cover art, a spinning record, sound waves and lyrics from subtitle files.  
+  *Where:* Home → Video tools → Music & voice
 - **Learn from a viral video** — Analyze a sample video (cut rhythm, hook, subtitles, music), score it, and build your video with the same formula.  
   *Where:* Home · Left sidebar → Learn style
 - **Smart shorts** — Find the best moments of a long video and build vertical shorts with a hook, subtitles, description & hashtags, with a preview of each short.  
@@ -127,9 +131,9 @@ Step-by-step recipes taken from the in-app guide (Home → More → Guide).
 - **My project templates** — Save a project's style; next time just pick new videos / photos to swap in.  
   *Where:* Home → My project templates · Timeline → Save project as template
 - **Smart editing (Smart Director)** — Drop all your videos, photos, music and subtitle files; the app analyzes them, suggests several edit plans, lets you preview each one, and builds the one you pick. “Re-edit” on the timeline reloads the same files for another plan.  
-  *Where:* Home card · Left sidebar → Smart editing · ⌘K
+  *Where:* Home → Video tools → Auto edit · Left sidebar → Smart editing · ⌘K
 - **Many video variants** — From one media library and one or more music / dialogue tracks, make several videos that keep the same music and lyrics but differ in visuals (scene order, style, color, zoom, optional mirrored shots). Shows how much the videos overlap, and can save or export them all. Music can come from your files, from the app's music library, or be left out to keep only the clips' original audio.  
-  *Where:* Home card · Variants button in the editor · ⌥⌘V
+  *Where:* Home → Video tools → Auto edit · Variants button in the editor · ⌥⌘V
 
 ### Make it viral
 

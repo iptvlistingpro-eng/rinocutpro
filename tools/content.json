@@ -2,6 +2,18 @@
  "features": [
   {
    "group": "Create videos",
+   "name": "Quick build",
+   "where": "Home → New project card → Quick build",
+   "what": "Drop files on the home screen and get a first cut: joined in order, useless parts (black screen, frozen or blurry picture, long silences) removed, colors evened out."
+  },
+  {
+   "group": "Create videos",
+   "name": "Music video from audio files",
+   "where": "Home → Video tools → Music & voice",
+   "what": "Turn songs into an album, a song list or a multi-song karaoke video with cover art, a spinning record, sound waves and lyrics from subtitle files."
+  },
+  {
+   "group": "Create videos",
    "name": "Learn from a viral video",
    "where": "Home · Left sidebar → Learn style",
    "what": "Analyze a sample video (cut rhythm, hook, subtitles, music), score it, and build your video with the same formula."
@@ -207,13 +219,13 @@
   {
    "group": "Create videos",
    "name": "Smart editing (Smart Director)",
-   "where": "Home card · Left sidebar → Smart editing · ⌘K",
+   "where": "Home → Video tools → Auto edit · Left sidebar → Smart editing · ⌘K",
    "what": "Drop all your videos, photos, music and subtitle files; the app analyzes them, suggests several edit plans, lets you preview each one, and builds the one you pick. “Re-edit” on the timeline reloads the same files for another plan."
   },
   {
    "group": "Create videos",
    "name": "Many video variants",
-   "where": "Home card · Variants button in the editor · ⌥⌘V",
+   "where": "Home → Video tools → Auto edit · Variants button in the editor · ⌥⌘V",
    "what": "From one media library and one or more music / dialogue tracks, make several videos that keep the same music and lyrics but differ in visuals (scene order, style, color, zoom, optional mirrored shots). Shows how much the videos overlap, and can save or export them all. Music can come from your files, from the app's music library, or be left out to keep only the clips' original audio."
   },
   {
