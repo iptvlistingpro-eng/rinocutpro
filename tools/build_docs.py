@@ -39,12 +39,12 @@ GATE = [
 VERIFY = f"To verify the download, compare its checksum with the one in the table: `shasum -a 256 {L['file']}`"
 ADDONS = [
     "**Offline Whisper subtitles** and **Demucs vocal separation** are optional add-ons installed from inside the app (Python 3 required). They download several hundred MB once and run entirely on your Mac.",
-    "**Apple speech recognition** and **Personal Voice** use macOS features; macOS will ask for permission the first time. Speech recognition for some languages (for example Vietnamese) is processed by Apple, not on your Mac.",
+    "**Apple speech recognition** and **Personal Voice** use macOS features; macOS will ask for permission the first time. On macOS 26 or newer speech recognition runs on your Mac; on older versions some languages (for example Vietnamese) are processed by Apple.",
     "**Premium voices** (ElevenLabs, OpenAI, Google, Azure, FPT.AI) need your own API key, entered in the app. Keys stay on your Mac.",
     "Reading view counts from a video link (A/B tests) only works for pages the platform shows publicly; otherwise type the numbers in manually.",
 ]
 FAQ = [
-    ("Does it upload my videos?", "Editing and rendering happen on your Mac, and so do the optional Whisper and Demucs add-ons. Some features use the network when you choose them: cloud voices send the text to read to the provider whose API key you entered, Vietnamese speech recognition sends the speech audio to Apple, reading view counts fetches the page you paste, and the add-ons download files once when installed."),
+    ("Does it upload my videos?", "Editing and rendering happen on your Mac, and so do the optional Whisper and Demucs add-ons. Some features use the network when you choose them: cloud voices send the text to read to the provider whose API key you entered, on macOS versions before 26 Vietnamese speech recognition sends the speech audio to Apple, reading view counts fetches the page you paste, and the add-ons download files once when installed."),
     ("macOS says the app is damaged or cannot be opened", "See “First launch” above. Builds that are not notarized need a one-time manual approval."),
     ("Will it run on an Intel Mac?", "No. RinoCut Pro is built for Apple Silicon only."),
     ("Where are my projects stored?", "Projects are `.rinocut` files in the folder you choose. App data (templates, music library, post log, backups index) lives in `~/Library/Application Support/RinoCut`."),

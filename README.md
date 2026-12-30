@@ -30,7 +30,7 @@ To verify the download, compare its checksum with the one in the table: `shasum 
 ## All versions
 | Version | Date | Download | macOS | Chip | Notarized | SHA-256 |
 |---|---|---|---|---|---|---|
-| 1.3 | 2026-12-28 | [RinoCut-Pro-1.3.dmg](https://github.com/iptvlistingpro-eng/rinocutpro/releases/download/v1.3/RinoCut-Pro-1.3.dmg) (19.6 MB) | 14.0+ | Apple Silicon (arm64) | Yes | `fc60c9f61118bacf…` |
+| 1.3 | 2026-12-28 | [RinoCut-Pro-1.3.dmg](https://github.com/iptvlistingpro-eng/rinocutpro/releases/download/v1.3/RinoCut-Pro-1.3.dmg) (21.3 MB) | 14.0+ | Apple Silicon (arm64) | Yes | `efdeabfb54ba14ca…` |
 | 1.2 | 2026-12-26 | [RinoCut-Pro-1.2.dmg](https://github.com/iptvlistingpro-eng/rinocutpro/releases/download/v1.2/RinoCut-Pro-1.2.dmg) (17.7 MB) | 14.0+ | Apple Silicon (arm64) | Yes | `dc42f464eae3ebf4…` |
 | 1.1 | 2026-12-24 | [RinoCut-Pro-1.1.dmg](https://github.com/iptvlistingpro-eng/rinocutpro/releases/download/v1.1/RinoCut-Pro-1.1.dmg) (16.4 MB) | 14.0+ | Apple Silicon (arm64) | Yes | `a3b7ebbf634ad5bc…` |
 | 1.0 | 2026-12-24 | [RinoCut-Pro-1.0.dmg](https://github.com/iptvlistingpro-eng/rinocutpro/releases/download/v1.0/RinoCut-Pro-1.0.dmg) (14.5 MB) | 14.0+ | Apple Silicon (arm64) | No | `f906664ccd21c182…` |
@@ -61,6 +61,13 @@ To verify the download, compare its checksum with the one in the table: `shasum 
   *Where:* Home → Video tools → Auto edit · Left sidebar → Smart editing · ⌘K
 - **Many video variants** — From one media library and one or more music / dialogue tracks, make several videos that keep the same music and lyrics but differ in visuals (scene order, style, color, zoom, optional mirrored shots). Shows how much the videos overlap, and can save or export them all. Music can come from your files, from the app's music library, or be left out to keep only the clips' original audio.  
   *Where:* Home → Video tools → Auto edit · Variants button in the editor · ⌥⌘V
+
+### Edit
+
+- **Change music** — Swap the song of a music clip for another one with a preview. Position, length, volume, fades and auto-ducking stay the same; shorter songs loop.  
+  *Where:* Select a music clip → Properties panel → Change music · Right-click the clip
+- **Flip, mirror and reverse** — Mirror a clip horizontally or vertically, or play it backwards (picture and sound); press again to return to the original.  
+  *Where:* Properties → Flip & reverse · right-click a clip · ⌘K
 
 ### Make it viral
 
@@ -125,11 +132,6 @@ To verify the download, compare its checksum with the one in the table: `shasum 
 - **Storage & cleanup** — See how much space projects use, and clean up temp files and unused separated-vocal files.  
   *Where:* Home → Storage
 
-### Edit
-
-- **Flip, mirror and reverse** — Mirror a clip horizontally or vertically, or play it backwards (picture and sound); press again to return to the original.  
-  *Where:* Properties → Flip & reverse · right-click a clip · ⌘K
-
 ### Beauty & effects
 
 - **Beauty retouch** — Smooth skin, blush, lipstick, bigger eyes, slimmer face and body; 6 one-tap looks or fine sliders.  
@@ -148,7 +150,7 @@ English, Tiếng Việt, 简体中文, Español, Português (Brasil), हिन�
 
 ## Notes
 - **Offline Whisper subtitles** and **Demucs vocal separation** are optional add-ons installed from inside the app (Python 3 required). They download several hundred MB once and run entirely on your Mac.
-- **Apple speech recognition** and **Personal Voice** use macOS features; macOS will ask for permission the first time. Speech recognition for some languages (for example Vietnamese) is processed by Apple, not on your Mac.
+- **Apple speech recognition** and **Personal Voice** use macOS features; macOS will ask for permission the first time. On macOS 26 or newer speech recognition runs on your Mac; on older versions some languages (for example Vietnamese) are processed by Apple.
 - **Premium voices** (ElevenLabs, OpenAI, Google, Azure, FPT.AI) need your own API key, entered in the app. Keys stay on your Mac.
 - Reading view counts from a video link (A/B tests) only works for pages the platform shows publicly; otherwise type the numbers in manually.
 

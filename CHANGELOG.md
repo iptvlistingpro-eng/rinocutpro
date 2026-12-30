@@ -2,14 +2,21 @@
 
 ## 1.3 — 2026-12-28
 
-New Beauty tab, music videos from audio files, and a new home screen with quick ways to start. Signed and notarized by Apple.
+New Beauty tab, music videos from audio files, smarter editing suggestions, more accurate subtitles, and a new home screen with quick ways to start. Signed and notarized by Apple.
 
 - Download: [RinoCut-Pro-1.3.dmg](https://github.com/iptvlistingpro-eng/rinocutpro/releases/download/v1.3/RinoCut-Pro-1.3.dmg)
-- SHA-256: `fc60c9f61118bacf5809fd9d86f035cb4a52abe83cb71c5a5acb450bf292f1d3`
+- SHA-256: `efdeabfb54ba14ca01961aaad0d2025d5bf0bab91c9606299507b03ed427caab`
 - Requires macOS 14.0+ · Apple Silicon (arm64) · Notarized: yes
 
 **Highlights**
 
+- Change music: select a music clip and swap the song. The new one keeps the same place, length, volume and fades; choose from the app's music, your music library, the project or a file.
+- Smart editing recognizes the kind of video and its quality, listens to the speech before suggesting, and always offers a Quick Edit that only trims waste and improves the picture. Captions can be turned on or off for each suggestion.
+- Unboxing videos from raw footage: keeps the best take of each action, removes idle and empty-table moments, and keeps true product colors. Cardboard boxes are recognized automatically; for other packaging, pick the category yourself.
+- Automatic subtitles for Vietnamese, Thai, Indonesian and more now run on your Mac (macOS 26 or newer), and words the app is unsure about are marked for review. Subtitles can be saved as SRT, VTT or TXT.
+- The home screen suggests up to four ways to edit based on the files you add.
+- Exported files are named after the title in the video tags when the project has no name yet.
+- Fixed: buttons and fields no longer light up by themselves when a window opens.
 - New home screen: drop videos, photos and music on the New project card, then create the project, get edit suggestions, or use Quick build. Your projects come next, and tools are grouped into folders.
 - Quick build: joins your files in order, cuts black screens, frozen or blurry pictures and long silences between sentences, and evens out the colors. One undo brings everything back.
 - Music video from audio files: albums, song lists or multi-song karaoke with cover art, a spinning record, sound waves and lyrics from subtitle files (SRT, LRC, VTT, ASS).

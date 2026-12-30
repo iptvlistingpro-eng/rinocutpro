@@ -13,6 +13,12 @@
    "what": "Turn songs into an album, a song list or a multi-song karaoke video with cover art, a spinning record, sound waves and lyrics from subtitle files."
   },
   {
+   "group": "Edit",
+   "name": "Change music",
+   "where": "Select a music clip → Properties panel → Change music · Right-click the clip",
+   "what": "Swap the song of a music clip for another one with a preview. Position, length, volume, fades and auto-ducking stay the same; shorter songs loop."
+  },
+  {
    "group": "Create videos",
    "name": "Learn from a viral video",
    "where": "Home · Left sidebar → Learn style",

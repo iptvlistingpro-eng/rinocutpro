@@ -25,7 +25,7 @@ To verify the download, compare its checksum with the one in the table: `shasum 
 
 ## 3. Optional add-ons and permissions
 - **Offline Whisper subtitles** and **Demucs vocal separation** are optional add-ons installed from inside the app (Python 3 required). They download several hundred MB once and run entirely on your Mac.
-- **Apple speech recognition** and **Personal Voice** use macOS features; macOS will ask for permission the first time. Speech recognition for some languages (for example Vietnamese) is processed by Apple, not on your Mac.
+- **Apple speech recognition** and **Personal Voice** use macOS features; macOS will ask for permission the first time. On macOS 26 or newer speech recognition runs on your Mac; on older versions some languages (for example Vietnamese) are processed by Apple.
 - **Premium voices** (ElevenLabs, OpenAI, Google, Azure, FPT.AI) need your own API key, entered in the app. Keys stay on your Mac.
 - Reading view counts from a video link (A/B tests) only works for pages the platform shows publicly; otherwise type the numbers in manually.
 
@@ -135,6 +135,13 @@ Step-by-step recipes taken from the in-app guide (Home → More → Guide).
 - **Many video variants** — From one media library and one or more music / dialogue tracks, make several videos that keep the same music and lyrics but differ in visuals (scene order, style, color, zoom, optional mirrored shots). Shows how much the videos overlap, and can save or export them all. Music can come from your files, from the app's music library, or be left out to keep only the clips' original audio.  
   *Where:* Home → Video tools → Auto edit · Variants button in the editor · ⌥⌘V
 
+### Edit
+
+- **Change music** — Swap the song of a music clip for another one with a preview. Position, length, volume, fades and auto-ducking stay the same; shorter songs loop.  
+  *Where:* Select a music clip → Properties panel → Change music · Right-click the clip
+- **Flip, mirror and reverse** — Mirror a clip horizontally or vertically, or play it backwards (picture and sound); press again to return to the original.  
+  *Where:* Properties → Flip & reverse · right-click a clip · ⌘K
+
 ### Make it viral
 
 - **Viral score** — Checks hook, length, cut rhythm, subtitles, call-to-action, covered text… for each platform, with quick-fix buttons.  
@@ -198,11 +205,6 @@ Step-by-step recipes taken from the in-app guide (Home → More → Guide).
 - **Storage & cleanup** — See how much space projects use, and clean up temp files and unused separated-vocal files.  
   *Where:* Home → Storage
 
-### Edit
-
-- **Flip, mirror and reverse** — Mirror a clip horizontally or vertically, or play it backwards (picture and sound); press again to return to the original.  
-  *Where:* Properties → Flip & reverse · right-click a clip · ⌘K
-
 ### Beauty & effects
 
 - **Beauty retouch** — Smooth skin, blush, lipstick, bigger eyes, slimmer face and body; 6 one-tap looks or fine sliders.  
@@ -218,7 +220,7 @@ Step-by-step recipes taken from the in-app guide (Home → More → Guide).
 
 ## 6. FAQ
 **Does it upload my videos?**  
-Editing and rendering happen on your Mac, and so do the optional Whisper and Demucs add-ons. Some features use the network when you choose them: cloud voices send the text to read to the provider whose API key you entered, Vietnamese speech recognition sends the speech audio to Apple, reading view counts fetches the page you paste, and the add-ons download files once when installed.
+Editing and rendering happen on your Mac, and so do the optional Whisper and Demucs add-ons. Some features use the network when you choose them: cloud voices send the text to read to the provider whose API key you entered, on macOS versions before 26 Vietnamese speech recognition sends the speech audio to Apple, reading view counts fetches the page you paste, and the add-ons download files once when installed.
 
 **macOS says the app is damaged or cannot be opened**  
 See “First launch” above. Builds that are not notarized need a one-time manual approval.
