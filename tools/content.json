@@ -8,6 +8,12 @@
   },
   {
    "group": "Create videos",
+   "name": "Edit to a voice-over",
+   "where": "Left sidebar → Smart editing → Edit to a voice-over",
+   "what": "Add your recorded narration; the video runs exactly as long as the voice, changes shots at the pauses between sentences and picks shots that fit the words."
+  },
+  {
+   "group": "Create videos",
    "name": "Music video from audio files",
    "where": "Home → Video tools → Music & voice",
    "what": "Turn songs into an album, a song list or a multi-song karaoke video with cover art, a spinning record, sound waves and lyrics from subtitle files."

@@ -114,6 +114,8 @@ Step-by-step recipes taken from the in-app guide (Home → More → Guide).
 
 - **Quick build** — Drop files on the home screen and get a first cut: joined in order, useless parts (black screen, frozen or blurry picture, long silences) removed, colors evened out.  
   *Where:* Home → New project card → Quick build
+- **Edit to a voice-over** — Add your recorded narration; the video runs exactly as long as the voice, changes shots at the pauses between sentences and picks shots that fit the words.  
+  *Where:* Left sidebar → Smart editing → Edit to a voice-over
 - **Music video from audio files** — Turn songs into an album, a song list or a multi-song karaoke video with cover art, a spinning record, sound waves and lyrics from subtitle files.  
   *Where:* Home → Video tools → Music & voice
 - **Learn from a viral video** — Analyze a sample video (cut rhythm, hook, subtitles, music), score it, and build your video with the same formula.  

@@ -2,14 +2,15 @@
 
 ## 1.3 — 2026-12-28
 
-Beauty and subtitles for a single clip, faster exports that continue after a crash, a project checker, favorites and suggestions based on your interests, music videos from audio files, and an important sound fix. Signed and notarized by Apple.
+Smart editing can now follow your recorded voice-over. Also in 1.3: beauty and subtitles for a single clip, faster exports that continue after a crash, a project checker, music videos from audio files, and an important sound fix. Signed and notarized by Apple.
 
 - Download: [RinoCut-Pro-1.3.dmg](https://github.com/iptvlistingpro-eng/rinocutpro/releases/download/v1.3/RinoCut-Pro-1.3.dmg)
-- SHA-256: `3dd5139508afcbe9a59435c4222ceee1b406b23c0eb7427be83369d14da06668`
+- SHA-256: `640d5a348420848d2542ce0ad3c60eb4b1e2f45a29488d39b5b7482b7d31f352`
 - Requires macOS 14.0+ · Apple Silicon (arm64) · Notarized: yes
 
 **Highlights**
 
+- Edit to a voice-over: in Smart editing, turn on “Edit to a voice-over” and add your recorded narration. The video runs exactly as long as the narration, changes shots at the pauses between sentences, and picks shots that fit what is being said.
 - Edit one clip on its own: the Properties panel now has Beauty and Subtitles sections that only affect the selected clip.
 - Your interests: choose what you usually make videos about, and the home screen suggests matching tools and templates.
 - Favorites on the home screen: pin the tools and templates you use most.

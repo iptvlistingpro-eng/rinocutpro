@@ -30,7 +30,7 @@ To verify the download, compare its checksum with the one in the table: `shasum 
 ## All versions
 | Version | Date | Download | macOS | Chip | Notarized | SHA-256 |
 |---|---|---|---|---|---|---|
-| 1.3 | 2026-12-28 | [RinoCut-Pro-1.3.dmg](https://github.com/iptvlistingpro-eng/rinocutpro/releases/download/v1.3/RinoCut-Pro-1.3.dmg) (26.3 MB) | 14.0+ | Apple Silicon (arm64) | Yes | `3dd5139508afcbe9…` |
+| 1.3 | 2026-12-28 | [RinoCut-Pro-1.3.dmg](https://github.com/iptvlistingpro-eng/rinocutpro/releases/download/v1.3/RinoCut-Pro-1.3.dmg) (26.6 MB) | 14.0+ | Apple Silicon (arm64) | Yes | `640d5a348420848d…` |
 | 1.2 | 2026-12-26 | [RinoCut-Pro-1.2.dmg](https://github.com/iptvlistingpro-eng/rinocutpro/releases/download/v1.2/RinoCut-Pro-1.2.dmg) (17.7 MB) | 14.0+ | Apple Silicon (arm64) | Yes | `dc42f464eae3ebf4…` |
 | 1.1 | 2026-12-24 | [RinoCut-Pro-1.1.dmg](https://github.com/iptvlistingpro-eng/rinocutpro/releases/download/v1.1/RinoCut-Pro-1.1.dmg) (16.4 MB) | 14.0+ | Apple Silicon (arm64) | Yes | `a3b7ebbf634ad5bc…` |
 | 1.0 | 2026-12-24 | [RinoCut-Pro-1.0.dmg](https://github.com/iptvlistingpro-eng/rinocutpro/releases/download/v1.0/RinoCut-Pro-1.0.dmg) (14.5 MB) | 14.0+ | Apple Silicon (arm64) | No | `f906664ccd21c182…` |
@@ -41,6 +41,8 @@ To verify the download, compare its checksum with the one in the table: `shasum 
 
 - **Quick build** — Drop files on the home screen and get a first cut: joined in order, useless parts (black screen, frozen or blurry picture, long silences) removed, colors evened out.  
   *Where:* Home → New project card → Quick build
+- **Edit to a voice-over** — Add your recorded narration; the video runs exactly as long as the voice, changes shots at the pauses between sentences and picks shots that fit the words.  
+  *Where:* Left sidebar → Smart editing → Edit to a voice-over
 - **Music video from audio files** — Turn songs into an album, a song list or a multi-song karaoke video with cover art, a spinning record, sound waves and lyrics from subtitle files.  
   *Where:* Home → Video tools → Music & voice
 - **Learn from a viral video** — Analyze a sample video (cut rhythm, hook, subtitles, music), score it, and build your video with the same formula.  
