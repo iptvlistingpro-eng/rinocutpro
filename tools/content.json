@@ -14,6 +14,18 @@
   },
   {
    "group": "Edit",
+   "name": "Beauty and subtitles for one clip",
+   "where": "Select a video clip → Properties panel → Beauty · Clip subtitles",
+   "what": "Retouch the face or create subtitles for the selected clip only, without touching the rest of the video."
+  },
+  {
+   "group": "Edit",
+   "name": "Check project",
+   "where": "Editor → Check project",
+   "what": "Finds problems on the timeline, shows where they are and fixes many of them in one click."
+  },
+  {
+   "group": "Edit",
    "name": "Change music",
    "where": "Select a music clip → Properties panel → Change music · Right-click the clip",
    "what": "Swap the song of a music clip for another one with a preview. Position, length, volume, fades and auto-ducking stay the same; shorter songs loop."
@@ -101,6 +113,12 @@
    "name": "Export for all platforms",
    "where": "Toolbar → All platforms",
    "what": "9:16, 1:1, 4:5, 16:9 in one go – framing auto-centers on faces, and it goes straight into the Posting Schedule."
+  },
+  {
+   "group": "Export & post",
+   "name": "Continue an interrupted export",
+   "where": "Home → unfinished export card",
+   "what": "After a crash or power cut, the export continues from the part that is already finished."
   },
   {
    "group": "Export & post",

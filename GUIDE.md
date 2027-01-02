@@ -137,6 +137,10 @@ Step-by-step recipes taken from the in-app guide (Home → More → Guide).
 
 ### Edit
 
+- **Beauty and subtitles for one clip** — Retouch the face or create subtitles for the selected clip only, without touching the rest of the video.  
+  *Where:* Select a video clip → Properties panel → Beauty · Clip subtitles
+- **Check project** — Finds problems on the timeline, shows where they are and fixes many of them in one click.  
+  *Where:* Editor → Check project
 - **Change music** — Swap the song of a music clip for another one with a preview. Position, length, volume, fades and auto-ducking stay the same; shorter songs loop.  
   *Where:* Select a music clip → Properties panel → Change music · Right-click the clip
 - **Flip, mirror and reverse** — Mirror a clip horizontally or vertically, or play it backwards (picture and sound); press again to return to the original.  
@@ -181,6 +185,8 @@ Step-by-step recipes taken from the in-app guide (Home → More → Guide).
 
 - **Export for all platforms** — 9:16, 1:1, 4:5, 16:9 in one go – framing auto-centers on faces, and it goes straight into the Posting Schedule.  
   *Where:* Toolbar → All platforms
+- **Continue an interrupted export** — After a crash or power cut, the export continues from the part that is already finished.  
+  *Where:* Home → unfinished export card
 - **Cover image (thumbnail)** — Quick-create from the best frame + a hook line, 9 sizes (YouTube, TikTok, Shopee…).  
   *Where:* Toolbar → Thumbnail
 - **Export & post shorts** — Pre-copies the description & hashtags and opens the TikTok/YouTube/Facebook/Instagram/Shopee upload page.  
@@ -220,7 +226,7 @@ Step-by-step recipes taken from the in-app guide (Home → More → Guide).
 
 ## 6. FAQ
 **Does it upload my videos?**  
-Editing and rendering happen on your Mac, and so do the optional Whisper and Demucs add-ons. Some features use the network when you choose them: cloud voices send the text to read to the provider whose API key you entered, on macOS versions before 26 Vietnamese speech recognition sends the speech audio to Apple, reading view counts fetches the page you paste, and the add-ons download files once when installed.
+Editing and rendering happen on your Mac, and so do the optional Whisper and Demucs add-ons. Some features use the network when you choose them: cloud voices send the text to read to the provider whose API key you entered, on macOS versions before 26 Vietnamese speech recognition sends the speech audio to Apple, reading view counts fetches the page you paste, the app asks GitHub once a day whether a new version is available, and the add-ons download files once when installed.
 
 **macOS says the app is damaged or cannot be opened**  
 See “First launch” above. Builds that are not notarized need a one-time manual approval.

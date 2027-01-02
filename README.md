@@ -30,7 +30,7 @@ To verify the download, compare its checksum with the one in the table: `shasum 
 ## All versions
 | Version | Date | Download | macOS | Chip | Notarized | SHA-256 |
 |---|---|---|---|---|---|---|
-| 1.3 | 2026-12-28 | [RinoCut-Pro-1.3.dmg](https://github.com/iptvlistingpro-eng/rinocutpro/releases/download/v1.3/RinoCut-Pro-1.3.dmg) (21.3 MB) | 14.0+ | Apple Silicon (arm64) | Yes | `efdeabfb54ba14ca…` |
+| 1.3 | 2026-12-28 | [RinoCut-Pro-1.3.dmg](https://github.com/iptvlistingpro-eng/rinocutpro/releases/download/v1.3/RinoCut-Pro-1.3.dmg) (26.3 MB) | 14.0+ | Apple Silicon (arm64) | Yes | `3dd5139508afcbe9…` |
 | 1.2 | 2026-12-26 | [RinoCut-Pro-1.2.dmg](https://github.com/iptvlistingpro-eng/rinocutpro/releases/download/v1.2/RinoCut-Pro-1.2.dmg) (17.7 MB) | 14.0+ | Apple Silicon (arm64) | Yes | `dc42f464eae3ebf4…` |
 | 1.1 | 2026-12-24 | [RinoCut-Pro-1.1.dmg](https://github.com/iptvlistingpro-eng/rinocutpro/releases/download/v1.1/RinoCut-Pro-1.1.dmg) (16.4 MB) | 14.0+ | Apple Silicon (arm64) | Yes | `a3b7ebbf634ad5bc…` |
 | 1.0 | 2026-12-24 | [RinoCut-Pro-1.0.dmg](https://github.com/iptvlistingpro-eng/rinocutpro/releases/download/v1.0/RinoCut-Pro-1.0.dmg) (14.5 MB) | 14.0+ | Apple Silicon (arm64) | No | `f906664ccd21c182…` |
@@ -64,6 +64,10 @@ To verify the download, compare its checksum with the one in the table: `shasum 
 
 ### Edit
 
+- **Beauty and subtitles for one clip** — Retouch the face or create subtitles for the selected clip only, without touching the rest of the video.  
+  *Where:* Select a video clip → Properties panel → Beauty · Clip subtitles
+- **Check project** — Finds problems on the timeline, shows where they are and fixes many of them in one click.  
+  *Where:* Editor → Check project
 - **Change music** — Swap the song of a music clip for another one with a preview. Position, length, volume, fades and auto-ducking stay the same; shorter songs loop.  
   *Where:* Select a music clip → Properties panel → Change music · Right-click the clip
 - **Flip, mirror and reverse** — Mirror a clip horizontally or vertically, or play it backwards (picture and sound); press again to return to the original.  
@@ -108,6 +112,8 @@ To verify the download, compare its checksum with the one in the table: `shasum 
 
 - **Export for all platforms** — 9:16, 1:1, 4:5, 16:9 in one go – framing auto-centers on faces, and it goes straight into the Posting Schedule.  
   *Where:* Toolbar → All platforms
+- **Continue an interrupted export** — After a crash or power cut, the export continues from the part that is already finished.  
+  *Where:* Home → unfinished export card
 - **Cover image (thumbnail)** — Quick-create from the best frame + a hook line, 9 sizes (YouTube, TikTok, Shopee…).  
   *Where:* Toolbar → Thumbnail
 - **Export & post shorts** — Pre-copies the description & hashtags and opens the TikTok/YouTube/Facebook/Instagram/Shopee upload page.  

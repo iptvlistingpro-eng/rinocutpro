@@ -44,7 +44,7 @@ ADDONS = [
     "Reading view counts from a video link (A/B tests) only works for pages the platform shows publicly; otherwise type the numbers in manually.",
 ]
 FAQ = [
-    ("Does it upload my videos?", "Editing and rendering happen on your Mac, and so do the optional Whisper and Demucs add-ons. Some features use the network when you choose them: cloud voices send the text to read to the provider whose API key you entered, on macOS versions before 26 Vietnamese speech recognition sends the speech audio to Apple, reading view counts fetches the page you paste, and the add-ons download files once when installed."),
+    ("Does it upload my videos?", "Editing and rendering happen on your Mac, and so do the optional Whisper and Demucs add-ons. Some features use the network when you choose them: cloud voices send the text to read to the provider whose API key you entered, on macOS versions before 26 Vietnamese speech recognition sends the speech audio to Apple, reading view counts fetches the page you paste, the app asks GitHub once a day whether a new version is available, and the add-ons download files once when installed."),
     ("macOS says the app is damaged or cannot be opened", "See “First launch” above. Builds that are not notarized need a one-time manual approval."),
     ("Will it run on an Intel Mac?", "No. RinoCut Pro is built for Apple Silicon only."),
     ("Where are my projects stored?", "Projects are `.rinocut` files in the folder you choose. App data (templates, music library, post log, backups index) lives in `~/Library/Application Support/RinoCut`."),
